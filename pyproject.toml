@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mc-tis"
+version = "0.1.0"
+description = "Complex port-field reconstruction, SAI optimization and CPU axon simulation for MC-TIS"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy>=1.26,<3", "scipy>=1.11,<2", "h5py>=3.9,<4", "openpyxl>=3.1,<4", "pymoo==0.6.1.6"]
+
+[project.scripts]
+mctis = "mctis.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
